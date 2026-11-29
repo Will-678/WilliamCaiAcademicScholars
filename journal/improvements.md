@@ -54,3 +54,8 @@ Rollback commit reference: 63e83404f25a9bd28cb5003744d40d39ddc8d9a2. Revert the 
 
 ## 2026-11-22 compiler review
 No code change. Evidence reviewed: 188 valid records, 0 eligible, queue check 94 overdue rows; the independent audit's queue checkpoint already covers the main defect. Recommendation only: close one named leader gap per week before adding records. Details in reviews/2026-11-22.md. No weights, thresholds, preferences or cadence changed.
+
+
+## 2026-11-29 independent audit
+
+Main finding: no persisted reports November24 through28; latest worker November23, latest report November23 with November20 closes, now nine days old. Existing quote-age guard prevents stale promotion. Proposed read-only publication freshness disclosure with fresh/stale/missing/timezone regression cases; no code implemented without diagnosing runner evidence. Reviewed201 structured records, seven-day available reports, queue, decisions, metadata and tools. Re-executed31 unittest tests successfully and201 validations (all structurally valid, zero attractive eligible). Queue205historicalrows,182flagged. Primary filings support SFM OCF555.127M (39weeks), BWXT cash568.526M and ALRM cash534.743M. Structural validity is not factual verification. Full evidence and source links: reviews/2026-11-29-independent.md. Saved review only; no investment model or cadence change. Rollback commit reference f6ca439d45e34d14f36f4aad51fae8098d9a9d37, restore via a new revert commit. Blocker: external runner execution logs unavailable in repository; no cause inferred.
