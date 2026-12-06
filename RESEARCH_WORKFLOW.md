@@ -74,3 +74,8 @@ Each worker run must report one existing leader's priority evidence gap, what it
 Before workers select a queue item and before morning compilation, run:
 python3 tools/queue_quality.py --today YYYY-MM-DD
 Use the actual America/New_York date. Exit 1 means disclosed queue issues need review, not that research must stop. Report overdue row counts, missing structured records and quote verification contradictions. Queue rows are historical entries, not necessarily unique companies. Consult the current structured record and source documentation before using any old queue assertion. Do not promote markdown-only legacy entries. Append dated corrections rather than rewriting past decisions. Prioritize closing an existing leader gap; repeated submissions polling that closes nothing must be reported as an unsuccessful attempt, not completed diligence. This check does not prove the sources or quotes true.
+
+
+## Saved report freshness checkpoint, 2026-12-06
+
+Before presenting saved research as current, run python3 tools/report_freshness.py from the repository root. It uses the America/New_York date and dated report filenames, not Git commit time. Exit1 means missing, future-dated or earlier-date output; disclose the age before research conclusions. This is a calendar-date disclosure, not proof that a scheduled run failed, not a market-session calendar and not verification of latest.md contents. Earlier reports remain useful historical research. Do not erase them, alter cadence or infer scheduler state. Continue useful work and diagnose the existing runner only with actual execution evidence.
